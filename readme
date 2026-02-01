@@ -1,0 +1,27 @@
+# 🛰️ Projet ISS
+
+Application de suivi de l'ISS en temps réel avec Python, Streamlit et Folium.
+
+## ⚠️ À lire en cas de changement de nom
+Si vous renommez le dossier du projet (ex: passer de "premier projet" à "projet ISS"), l'environnement virtuel (`.venv`) ne fonctionnera plus car les liens sont cassés.
+**Solution :** Suivez la section "Installation / Réparation" ci-dessous pour le recréer proprement.
+
+---
+
+## ⚙️ Installation / Réparation (Windows)
+
+Si vous venez de télécharger le projet ou de le renommer, suivez ces étapes dans l'ordre pour tout remettre à neuf.
+
+Ouvrez votre terminal (CMD ou PowerShell) dans le dossier du projet :
+
+### 1. Nettoyage (Si nécessaire)
+Si un dossier nommé `.venv` existe déjà, **supprimez-le** manuellement (clic droit > supprimer) pour partir sur une base saine.
+
+### 2. Création de l'environnement
+Recréez l'environnement virtuel propre :
+```cmd
+python3 -m venv .venv
+rentrer dans l'environnement : source .venv/bin/activate
+
+### 3.Lancement de l'application en local
+streamlit run app.py
